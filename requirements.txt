@@ -1,0 +1,6 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+eth-account==0.10.0
+hyperliquid-python-sdk==0.6.0
+pydantic==2.5.0
+python-dotenv==1.0.0
